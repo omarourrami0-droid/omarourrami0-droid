@@ -1,56 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 280" width="1120" height="280" role="img" aria-label="Omar Ourrami — Web &amp; App Builder, AI Integration &amp; Automation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-label="Omar Ourrami — AI Agents, Android &amp; Web Systems, Workflow Automation">
   <defs>
-    <radialGradient id="emeraldBg" cx="52%" cy="42%" r="68%">
+    <radialGradient id="ghDarkBg" cx="28%" cy="35%" r="78%">
       <stop offset="0%" stop-color="#0B3B35"/>
-      <stop offset="55%" stop-color="#05211E"/>
-      <stop offset="100%" stop-color="#021110"/>
+      <stop offset="52%" stop-color="#051E1B"/>
+      <stop offset="100%" stop-color="#040D0D"/>
+    </radialGradient>
+    <radialGradient id="rightGlow" cx="80%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#A3E635" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#040D0D" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="limeRule" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#A3E635" stop-opacity="0.95"/>
-      <stop offset="60%" stop-color="#4ADE80" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#A3E635" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#34D399" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#A3E635" stop-opacity="0.05"/>
     </linearGradient>
-    <pattern id="dotMatrix" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.4" fill="#34D399" fill-opacity="0.34"/>
+    <linearGradient id="termBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A3E635" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="engGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#34D399" stroke-opacity="0.07" stroke-width="1"/>
     </pattern>
+    <clipPath id="cardClip">
+      <rect width="1120" height="300" rx="16"/>
+    </clipPath>
   </defs>
 
-  <!-- Deep Forest Emerald LinkedIn-Matched Canvas -->
-  <rect width="1120" height="280" rx="16" fill="url(#emeraldBg)"/>
-  <rect x="0.75" y="0.75" width="1118.5" height="278.5" rx="15.25" fill="none" stroke="#114A43" stroke-width="1.5"/>
+  <g clip-path="url(#cardClip)">
+    <!-- Base Deep Forest-Emerald & Obsidian Canvas -->
+    <rect width="1120" height="300" fill="url(#ghDarkBg)"/>
+    <rect width="1120" height="300" fill="url(#engGrid)"/>
+    <rect width="1120" height="300" fill="url(#rightGlow)"/>
 
-  <!-- Right Dot Matrix Accent (matching LinkedIn cover) -->
-  <rect x="850" y="34" width="216" height="212" fill="url(#dotMatrix)" opacity="0.85"/>
+    <!-- Subtle Vertical Accent Bar -->
+    <rect x="44" y="48" width="4" height="200" rx="2" fill="#A3E635"/>
 
-  <!-- Left Subtle Radial Glow -->
-  <circle cx="960" cy="140" r="88" fill="#10B981" fill-opacity="0.07"/>
-  <circle cx="960" cy="140" r="52" fill="none" stroke="#A3E635" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="4 5">
-    <animateTransform attributeName="transform" type="rotate" from="0 960 140" to="360 960 140" dur="26s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="960" cy="140" r="6" fill="#A3E635">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/>
-  </circle>
+    <!-- Left Column: Developer Identity -->
+    <g transform="translate(68, 48)">
+      <!-- Live GitHub Status Pill + Handle -->
+      <rect x="0" y="0" width="224" height="26" rx="13" fill="#041C19" stroke="#1E5D53" stroke-width="1"/>
+      <circle cx="16" cy="13" r="4" fill="#A3E635">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="28" y="17" fill="#BEF264" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">SHIPPING OPEN-SOURCE AI</text>
 
-  <!-- Signature Electric-Lime Vertical Accent Bar -->
-  <rect x="64" y="54" width="4.5" height="168" rx="2.25" fill="#A3E635"/>
+      <text x="238" y="17" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" opacity="0.8">@omarourrami0-droid</text>
 
-  <!-- Main LinkedIn-Style Identity Block -->
-  <g transform="translate(92, 54)">
-    <text x="0" y="18" fill="#A3E635" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.6">CASABLANCA  ·  MOROCCO</text>
+      <!-- Main Name -->
+      <text x="0" y="88" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">Omar Ourrami</text>
 
-    <text x="0" y="74" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">Omar Ourrami</text>
+      <!-- Concise Engineering Tagline -->
+      <text x="0" y="124" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400">AI Agents  ·  Android &amp; Web Systems  ·  Automation</text>
 
-    <text x="0" y="112" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">Web &amp; App Builder  ·  AI Integration  ·  Automation</text>
+      <!-- Clean Domain Chips -->
+      <g transform="translate(0, 150)">
+        <rect x="0" y="0" width="166" height="32" rx="8" fill="#072621" stroke="#A3E635" stroke-opacity="0.7" stroke-width="1.2"/>
+        <text x="83" y="20.5" text-anchor="middle" fill="#BEF264" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.6">AI AGENTS &amp; MCP</text>
 
-    <!-- Outlined Electric-Lime Expertise Pill -->
-    <g transform="translate(0, 132)">
-      <rect x="0" y="0" width="356" height="34" rx="8" fill="#041F1C" stroke="#A3E635" stroke-width="1.4"/>
-      <text x="178" y="21.5" text-anchor="middle" fill="#BEF264" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">AI AGENTS  ·  PROMPT ENGINEERING</text>
+        <rect x="178" y="0" width="154" height="32" rx="8" fill="#06221E" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.1"/>
+        <text x="255" y="20.5" text-anchor="middle" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.5">KOTLIN · ANDROID</text>
 
-      <text x="378" y="21.5" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" opacity="0.85">ODOO ERP  ·  ANDROID  ·  PYTHON</text>
+        <rect x="344" y="0" width="160" height="32" rx="8" fill="#06221E" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1.1"/>
+        <text x="424" y="20.5" text-anchor="middle" fill="#99F6E4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.5">PYTHON · ODOO ERP</text>
+      </g>
     </g>
+
+    <!-- Right Column: GitHub-Native Live Terminal Card -->
+    <g transform="translate(612, 34)">
+      <rect x="0" y="0" width="466" height="232" rx="12" fill="#041010" fill-opacity="0.92" stroke="url(#termBorder)" stroke-width="1.3"/>
+
+      <!-- Terminal Title Bar -->
+      <path d="M 1 12 Q 1 1 12 1 L 454 1 Q 465 1 465 12 L 465 32 L 1 32 Z" fill="#081E1C"/>
+      <line x1="1" y1="32" x2="465" y2="32" stroke="#113A35" stroke-width="1"/>
+      <circle cx="18" cy="16.5" r="4.5" fill="#EF4444" fill-opacity="0.8"/>
+      <circle cx="34" cy="16.5" r="4.5" fill="#F59E0B" fill-opacity="0.8"/>
+      <circle cx="50" cy="16.5" r="4.5" fill="#22C55E" fill-opacity="0.85"/>
+      <text x="233" y="20.5" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" opacity="0.8">omar@casablanca:~/workspace — zsh</text>
+
+      <!-- Terminal Body -->
+      <g transform="translate(20, 56)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+        <text x="0" y="0"><tspan fill="#A3E635" font-weight="700">$</tspan><tspan fill="#94A3B8"> cat </tspan><tspan fill="#F8FAFC">profile.yml</tspan></text>
+
+        <text x="0" y="26"><tspan fill="#34D399">ai_stack:</tspan><tspan fill="#E2E8F0">  [Gemini Live, OpenAI, Claude, MCP]</tspan></text>
+        <text x="0" y="48"><tspan fill="#34D399">mobile:</tspan><tspan fill="#E2E8F0">    [Kotlin, Compose, Accessibility]</tspan></text>
+        <text x="0" y="70"><tspan fill="#34D399">backend:</tspan><tspan fill="#E2E8F0">   [Python, FastAPI, TypeScript, Odoo]</tspan></text>
+        <text x="0" y="92"><tspan fill="#34D399">workflow:</tspan><tspan fill="#E2E8F0">  [Claude Code, Codex, Antigravity]</tspan></text>
+
+        <text x="0" y="122"><tspan fill="#A3E635" font-weight="700">$</tspan><tspan fill="#94A3B8"> gh release view </tspan><tspan fill="#F8FAFC">skypilot-android</tspan></text>
+        <text x="0" y="146"><tspan fill="#A3E635" font-weight="700">✓</tspan><tspan fill="#BEF264" font-weight="700"> v3.5.0</tspan><tspan fill="#94A3B8">  ·  39 tools  ·  StrongBox Security</tspan></text>
+
+        <!-- Prompt + Blinking Cursor -->
+        <text x="0" y="168"><tspan fill="#A3E635" font-weight="700">$</tspan></text>
+        <rect x="16" y="156" width="8" height="14" rx="1.5" fill="#A3E635">
+          <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <!-- Bottom Signature Accent Bar -->
+    <rect x="0" y="296" width="1120" height="4" fill="url(#limeRule)"/>
   </g>
 
-  <!-- Signature Bottom Lime Edge Line -->
-  <rect x="0" y="276" width="1120" height="4" rx="2" fill="url(#limeRule)"/>
+  <!-- Crisp Outer Hairline Border -->
+  <rect x="0.75" y="0.75" width="1118.5" height="298.5" rx="15.25" fill="none" stroke="#164E46" stroke-width="1.5"/>
 </svg>
