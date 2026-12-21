@@ -1,108 +1,469 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-label="Omar Ourrami — AI Agents, Android &amp; Web Systems, Workflow Automation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 320" width="1120" height="320" role="img" aria-label="Omar Ourrami — Animated AI Agents, Android &amp; Web Systems, Automation Banner">
   <defs>
-    <radialGradient id="ghDarkBg" cx="28%" cy="35%" r="78%">
-      <stop offset="0%" stop-color="#0B3B35"/>
-      <stop offset="52%" stop-color="#051E1B"/>
-      <stop offset="100%" stop-color="#040D0D"/>
+    <radialGradient id="bgMain" cx="26%" cy="32%" r="82%">
+      <stop offset="0%" stop-color="#0C413A"/>
+      <stop offset="50%" stop-color="#051E1B"/>
+      <stop offset="100%" stop-color="#030B0B"/>
     </radialGradient>
-    <radialGradient id="rightGlow" cx="80%" cy="50%" r="42%">
-      <stop offset="0%" stop-color="#A3E635" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#10B981" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#040D0D" stop-opacity="0"/>
+
+    <radialGradient id="ambientOrb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A3E635" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#030B0B" stop-opacity="0"/>
     </radialGradient>
+
+    <radialGradient id="ambientOrb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.20"/>
+      <stop offset="60%" stop-color="#0F766E" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#030B0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sweepLight" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0%" stop-color="#A3E635" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#34D399" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#BEF264" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#34D399" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#A3E635" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="42%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#D9F99D"/>
+      <stop offset="58%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+      <animate attributeName="x1" values="-1;2" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;3" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+
     <linearGradient id="limeRule" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#A3E635" stop-opacity="0.95"/>
-      <stop offset="48%" stop-color="#34D399" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#A3E635" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#A3E635" stop-opacity="0.08"/>
     </linearGradient>
+
+    <linearGradient id="runnerGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A3E635" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#BEF264" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
     <linearGradient id="termBorder" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#A3E635" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#10B981" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.35"/>
+      <stop offset="0%" stop-color="#A3E635" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.45"/>
     </linearGradient>
+
     <pattern id="engGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#34D399" stroke-opacity="0.07" stroke-width="1"/>
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#34D399" stroke-opacity="0.075" stroke-width="1"/>
     </pattern>
+
     <clipPath id="cardClip">
-      <rect width="1120" height="300" rx="16"/>
+      <rect width="1120" height="320" rx="16"/>
+    </clipPath>
+
+    <!-- Typing clip paths for each of the 3 scenes -->
+    <clipPath id="typeCmd1">
+      <rect x="0" y="-16" width="0" height="24">
+        <animate attributeName="width" values="0;0;220;220;0;0" keyTimes="0;0.01;0.06;0.32;0.335;1" dur="24s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeCmd2">
+      <rect x="0" y="-16" width="0" height="24">
+        <animate attributeName="width" values="0;0;300;300;0;0" keyTimes="0;0.34;0.40;0.655;0.67;1" dur="24s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeCmd3">
+      <rect x="0" y="-16" width="0" height="24">
+        <animate attributeName="width" values="0;0;300;300;0" keyTimes="0;0.675;0.735;0.985;1" dur="24s" repeatCount="indefinite"/>
+      </rect>
     </clipPath>
   </defs>
 
+  <style><![CDATA[
+    .orb-a { animation: floatA 14s ease-in-out infinite; }
+    .orb-b { animation: floatB 18s ease-in-out infinite; }
+    .sweep { animation: sweepMove 10s ease-in-out infinite; }
+    .runner-top { animation: runX 6s linear infinite; }
+    .runner-bot { animation: runXRev 7.5s linear infinite; }
+    .bar-pulse { animation: barGlow 4.5s ease-in-out infinite; }
+
+    .sonar-ring {
+      transform-origin: 16px 13px;
+      animation: sonar 2.4s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+    }
+
+    .pkt1 { stroke-dasharray: 42 520; animation: flowDash 5.5s linear infinite; }
+    .pkt2 { stroke-dasharray: 34 480; animation: flowDash 6.8s linear infinite -2.1s; }
+    .pkt3 { stroke-dasharray: 28 440; animation: flowDash 4.9s linear infinite -1.2s; }
+
+    /* Chip wave synced with the 3 scenes (24s cycle) */
+    .chip1 { animation: chipHi1 24s ease-in-out infinite; }
+    .chip2 { animation: chipHi2 24s ease-in-out infinite; }
+    .chip3 { animation: chipHi3 24s ease-in-out infinite; }
+
+    /* 3 Terminal Scenes across a full 24s loop */
+    .scene1 { animation: sc1 24s linear infinite; }
+    .scene2 { animation: sc2 24s linear infinite; }
+    .scene3 { animation: sc3 24s linear infinite; }
+
+    /* Staggered line reveals inside Scene 1 (0% - 33.3%) */
+    .s1-l1 { animation: s1L1 24s ease-out infinite; }
+    .s1-l2 { animation: s1L2 24s ease-out infinite; }
+    .s1-l3 { animation: s1L3 24s ease-out infinite; }
+    .s1-l4 { animation: s1L4 24s ease-out infinite; }
+    .s1-l5 { animation: s1L5 24s ease-out infinite; }
+
+    /* Staggered line reveals inside Scene 2 (33.3% - 66.6%) */
+    .s2-l1 { animation: s2L1 24s ease-out infinite; }
+    .s2-l2 { animation: s2L2 24s ease-out infinite; }
+    .s2-l3 { animation: s2L3 24s ease-out infinite; }
+    .s2-l4 { animation: s2L4 24s ease-out infinite; }
+
+    /* Staggered line reveals inside Scene 3 (66.6% - 100%) */
+    .s3-l1 { animation: s3L1 24s ease-out infinite; }
+    .s3-l2 { animation: s3L2 24s ease-out infinite; }
+    .s3-l3 { animation: s3L3 24s ease-out infinite; }
+    .s3-l4 { animation: s3L4 24s ease-out infinite; }
+
+    /* Equalizer bars in Scene 3 */
+    .eq1 { transform-origin: 0px 14px; animation: eqPulse 0.9s ease-in-out infinite; }
+    .eq2 { transform-origin: 0px 14px; animation: eqPulse 0.7s ease-in-out infinite -0.25s; }
+    .eq3 { transform-origin: 0px 14px; animation: eqPulse 1.05s ease-in-out infinite -0.5s; }
+    .eq4 { transform-origin: 0px 14px; animation: eqPulse 0.8s ease-in-out infinite -0.15s; }
+    .eq5 { transform-origin: 0px 14px; animation: eqPulse 0.95s ease-in-out infinite -0.4s; }
+
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(38px, 18px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-42px, -22px); }
+    }
+    @keyframes sweepMove {
+      0% { transform: translateX(-460px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(1320px); opacity: 0; }
+    }
+    @keyframes runX {
+      0% { transform: translateX(-240px); }
+      100% { transform: translateX(1220px); }
+    }
+    @keyframes runXRev {
+      0% { transform: translateX(1220px); }
+      100% { transform: translateX(-240px); }
+    }
+    @keyframes barGlow {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+    @keyframes sonar {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(2.9); opacity: 0; }
+    }
+    @keyframes flowDash {
+      0% { stroke-dashoffset: 560; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    @keyframes chipHi1 {
+      0%, 31% { stroke: #A3E635; stroke-opacity: 0.95; fill: #0A332C; }
+      35%, 97% { stroke: #34D399; stroke-opacity: 0.35; fill: #06211D; }
+      100% { stroke: #A3E635; stroke-opacity: 0.95; fill: #0A332C; }
+    }
+    @keyframes chipHi2 {
+      0%, 32% { stroke: #34D399; stroke-opacity: 0.35; fill: #06211D; }
+      35%, 64% { stroke: #A3E635; stroke-opacity: 0.95; fill: #0A332C; }
+      68%, 100% { stroke: #34D399; stroke-opacity: 0.35; fill: #06211D; }
+    }
+    @keyframes chipHi3 {
+      0%, 65% { stroke: #2DD4BF; stroke-opacity: 0.35; fill: #06211D; }
+      69%, 97% { stroke: #A3E635; stroke-opacity: 0.95; fill: #0A332C; }
+      100% { stroke: #2DD4BF; stroke-opacity: 0.35; fill: #06211D; }
+    }
+
+    @keyframes sc1 {
+      0%, 31.5% { opacity: 1; }
+      33.5%, 98.5% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes sc2 {
+      0%, 33% { opacity: 0; }
+      34.5%, 65% { opacity: 1; }
+      67%, 100% { opacity: 0; }
+    }
+    @keyframes sc3 {
+      0%, 66.5% { opacity: 0; }
+      68%, 98% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    @keyframes s1L1 {
+      0%, 6.5% { opacity: 0; transform: translateY(5px); }
+      9%, 31.5% { opacity: 1; transform: translateY(0px); }
+      33.5%, 100% { opacity: 0; }
+    }
+    @keyframes s1L2 {
+      0%, 9% { opacity: 0; transform: translateY(5px); }
+      11.5%, 31.5% { opacity: 1; transform: translateY(0px); }
+      33.5%, 100% { opacity: 0; }
+    }
+    @keyframes s1L3 {
+      0%, 11.5% { opacity: 0; transform: translateY(5px); }
+      14%, 31.5% { opacity: 1; transform: translateY(0px); }
+      33.5%, 100% { opacity: 0; }
+    }
+    @keyframes s1L4 {
+      0%, 14% { opacity: 0; transform: translateY(5px); }
+      16.5%, 31.5% { opacity: 1; transform: translateY(0px); }
+      33.5%, 100% { opacity: 0; }
+    }
+    @keyframes s1L5 {
+      0%, 17.5% { opacity: 0; transform: translateY(4px); }
+      20%, 31.5% { opacity: 1; transform: translateY(0px); }
+      33.5%, 100% { opacity: 0; }
+    }
+
+    @keyframes s2L1 {
+      0%, 40.5% { opacity: 0; transform: translateY(5px); }
+      43%, 65% { opacity: 1; transform: translateY(0px); }
+      67%, 100% { opacity: 0; }
+    }
+    @keyframes s2L2 {
+      0%, 43.5% { opacity: 0; transform: translateY(5px); }
+      46%, 65% { opacity: 1; transform: translateY(0px); }
+      67%, 100% { opacity: 0; }
+    }
+    @keyframes s2L3 {
+      0%, 46.5% { opacity: 0; transform: translateY(5px); }
+      49%, 65% { opacity: 1; transform: translateY(0px); }
+      67%, 100% { opacity: 0; }
+    }
+    @keyframes s2L4 {
+      0%, 51% { opacity: 0; transform: translateY(4px); }
+      53.5%, 65% { opacity: 1; transform: translateY(0px); }
+      67%, 100% { opacity: 0; }
+    }
+
+    @keyframes s3L1 {
+      0%, 74% { opacity: 0; transform: translateY(5px); }
+      76.5%, 98% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; }
+    }
+    @keyframes s3L2 {
+      0%, 77.5% { opacity: 0; transform: translateY(5px); }
+      80%, 98% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; }
+    }
+    @keyframes s3L3 {
+      0%, 81% { opacity: 0; transform: translateY(5px); }
+      83.5%, 98% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; }
+    }
+    @keyframes s3L4 {
+      0%, 85% { opacity: 0; transform: translateY(4px); }
+      87.5%, 98% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; }
+    }
+
+    @keyframes eqPulse {
+      0%, 100% { transform: scaleY(0.32); }
+      50% { transform: scaleY(1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .scene1 { opacity: 1 !important; }
+      .scene2, .scene3 { opacity: 0 !important; }
+      .s1-l1, .s1-l2, .s1-l3, .s1-l4, .s1-l5 { opacity: 1 !important; }
+    }
+  ]]></style>
+
   <g clip-path="url(#cardClip)">
-    <!-- Base Deep Forest-Emerald & Obsidian Canvas -->
-    <rect width="1120" height="300" fill="url(#ghDarkBg)"/>
-    <rect width="1120" height="300" fill="url(#engGrid)"/>
-    <rect width="1120" height="300" fill="url(#rightGlow)"/>
+    <!-- Layer 1: Deep Emerald-Obsidian Base + Grid + Floating Orbs -->
+    <rect width="1120" height="320" fill="url(#bgMain)"/>
+    <rect width="1120" height="320" fill="url(#engGrid)"/>
+    <circle class="orb-a" cx="240" cy="110" r="240" fill="url(#ambientOrb2)"/>
+    <circle class="orb-b" cx="870" cy="175" r="260" fill="url(#ambientOrb1)"/>
 
-    <!-- Subtle Vertical Accent Bar -->
-    <rect x="44" y="48" width="4" height="200" rx="2" fill="#A3E635"/>
+    <!-- Animated Circuit Telemetry Bus Lines -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 0 74 L 220 74 L 254 108 L 560 108 L 594 142 L 620 142" stroke="#10B981" stroke-opacity="0.14" stroke-width="1.2"/>
+      <path class="pkt1" d="M 0 74 L 220 74 L 254 108 L 560 108 L 594 142 L 620 142" stroke="#A3E635" stroke-opacity="0.72" stroke-width="1.8"/>
 
-    <!-- Left Column: Developer Identity -->
-    <g transform="translate(68, 48)">
-      <!-- Live GitHub Status Pill + Handle -->
-      <rect x="0" y="0" width="224" height="26" rx="13" fill="#041C19" stroke="#1E5D53" stroke-width="1"/>
-      <circle cx="16" cy="13" r="4" fill="#A3E635">
-        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
-      </circle>
+      <path d="M 0 258 L 310 258 L 348 220 L 570 220 L 600 190 L 620 190" stroke="#34D399" stroke-opacity="0.13" stroke-width="1.2"/>
+      <path class="pkt2" d="M 0 258 L 310 258 L 348 220 L 570 220 L 600 190 L 620 190" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.6"/>
+
+      <path d="M 480 0 L 480 46 L 520 86 L 620 86" stroke="#A3E635" stroke-opacity="0.11" stroke-width="1.1"/>
+      <path class="pkt3" d="M 480 0 L 480 46 L 520 86 L 620 86" stroke="#BEF264" stroke-opacity="0.65" stroke-width="1.5"/>
+    </g>
+
+    <!-- Diagonal Cinematic Light Sweep -->
+    <rect class="sweep" x="0" y="-40" width="320" height="400" fill="url(#sweepLight)" transform="skewX(-18)"/>
+
+    <!-- Top & Bottom Energy Runners -->
+    <rect class="runner-top" x="0" y="0" width="210" height="2.5" fill="url(#runnerGlow)"/>
+    <rect x="0" y="316" width="1120" height="4" fill="url(#limeRule)"/>
+    <rect class="runner-bot" x="0" y="316" width="190" height="4" fill="url(#runnerGlow)"/>
+
+    <!-- Left Vertical Electric-Lime Accent Bar with Traveling Highlight -->
+    <rect class="bar-pulse" x="42" y="48" width="4" height="224" rx="2" fill="#A3E635"/>
+    <rect x="42" y="48" width="4" height="46" rx="2" fill="#ECFCCB">
+      <animate attributeName="y" values="48;226;48" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.4;0.9" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Layer 2: Left Identity Column -->
+    <g transform="translate(66, 48)">
+      <!-- Live Sonar Status Pill + Handle -->
+      <rect x="0" y="0" width="234" height="26" rx="13" fill="#041B18" stroke="#1E5D53" stroke-width="1"/>
+      <circle class="sonar-ring" cx="16" cy="13" r="4" fill="none" stroke="#A3E635" stroke-width="1.4"/>
+      <circle cx="16" cy="13" r="4" fill="#A3E635"/>
       <text x="28" y="17" fill="#BEF264" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">SHIPPING OPEN-SOURCE AI</text>
+      <text x="248" y="17" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" opacity="0.85">@omarourrami0-droid</text>
 
-      <text x="238" y="17" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" opacity="0.8">@omarourrami0-droid</text>
+      <!-- Main Shimmering Display Title -->
+      <text x="0" y="92" fill="url(#nameGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.3">Omar Ourrami</text>
 
-      <!-- Main Name -->
-      <text x="0" y="88" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">Omar Ourrami</text>
+      <!-- Tagline -->
+      <text x="0" y="128" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400">AI Agents  ·  Android &amp; Web Systems  ·  Automation</text>
 
-      <!-- Concise Engineering Tagline -->
-      <text x="0" y="124" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400">AI Agents  ·  Android &amp; Web Systems  ·  Automation</text>
+      <!-- Synced Domain Pills (Wave Highlight Across 24s) -->
+      <g transform="translate(0, 154)">
+        <rect class="chip1" x="0" y="0" width="166" height="32" rx="8" fill="#072621" stroke="#A3E635" stroke-width="1.25"/>
+        <text x="83" y="20.5" text-anchor="middle" fill="#D9F99D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.6">AI AGENTS &amp; MCP</text>
 
-      <!-- Clean Domain Chips -->
-      <g transform="translate(0, 150)">
-        <rect x="0" y="0" width="166" height="32" rx="8" fill="#072621" stroke="#A3E635" stroke-opacity="0.7" stroke-width="1.2"/>
-        <text x="83" y="20.5" text-anchor="middle" fill="#BEF264" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.6">AI AGENTS &amp; MCP</text>
-
-        <rect x="178" y="0" width="154" height="32" rx="8" fill="#06221E" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.1"/>
+        <rect class="chip2" x="178" y="0" width="154" height="32" rx="8" fill="#06211D" stroke="#34D399" stroke-width="1.2"/>
         <text x="255" y="20.5" text-anchor="middle" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.5">KOTLIN · ANDROID</text>
 
-        <rect x="344" y="0" width="160" height="32" rx="8" fill="#06221E" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1.1"/>
+        <rect class="chip3" x="344" y="0" width="160" height="32" rx="8" fill="#06211D" stroke="#2DD4BF" stroke-width="1.2"/>
         <text x="424" y="20.5" text-anchor="middle" fill="#99F6E4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.5">PYTHON · ODOO ERP</text>
       </g>
+
+      <!-- Subtle Location & System Meta -->
+      <text x="0" y="216" fill="#6EE7B7" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.9">CASABLANCA, MA  ·  REALTIME VOICE &amp; VISION  ·  SECURITY-FIRST</text>
     </g>
 
-    <!-- Right Column: GitHub-Native Live Terminal Card -->
-    <g transform="translate(612, 34)">
-      <rect x="0" y="0" width="466" height="232" rx="12" fill="#041010" fill-opacity="0.92" stroke="url(#termBorder)" stroke-width="1.3"/>
+    <!-- Layer 3: Right Column — 24-Second 3-Scene Live Animated Terminal -->
+    <g transform="translate(606, 30)">
+      <rect x="0" y="0" width="474" height="258" rx="12" fill="#041010" fill-opacity="0.94" stroke="url(#termBorder)" stroke-width="1.35"/>
 
-      <!-- Terminal Title Bar -->
-      <path d="M 1 12 Q 1 1 12 1 L 454 1 Q 465 1 465 12 L 465 32 L 1 32 Z" fill="#081E1C"/>
-      <line x1="1" y1="32" x2="465" y2="32" stroke="#113A35" stroke-width="1"/>
-      <circle cx="18" cy="16.5" r="4.5" fill="#EF4444" fill-opacity="0.8"/>
-      <circle cx="34" cy="16.5" r="4.5" fill="#F59E0B" fill-opacity="0.8"/>
-      <circle cx="50" cy="16.5" r="4.5" fill="#22C55E" fill-opacity="0.85"/>
-      <text x="233" y="20.5" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" opacity="0.8">omar@casablanca:~/workspace — zsh</text>
+      <!-- Window Header -->
+      <path d="M 1 12 Q 1 1 12 1 L 462 1 Q 473 1 473 12 L 473 32 L 1 32 Z" fill="#08201D"/>
+      <line x1="1" y1="32" x2="473" y2="32" stroke="#13423C" stroke-width="1"/>
+      <circle cx="18" cy="16.5" r="4.5" fill="#EF4444" fill-opacity="0.85"/>
+      <circle cx="34" cy="16.5" r="4.5" fill="#F59E0B" fill-opacity="0.85"/>
+      <circle cx="50" cy="16.5" r="4.5" fill="#22C55E" fill-opacity="0.9"/>
+      <text x="237" y="20.5" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" opacity="0.85">omar@casablanca:~/workspace — zsh</text>
 
-      <!-- Terminal Body -->
-      <g transform="translate(20, 56)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
-        <text x="0" y="0"><tspan fill="#A3E635" font-weight="700">$</tspan><tspan fill="#94A3B8"> cat </tspan><tspan fill="#F8FAFC">profile.yml</tspan></text>
+      <!-- Live Signal Equalizer (Top-Right of Terminal Header) -->
+      <g transform="translate(428, 9)" fill="#A3E635" opacity="0.85">
+        <rect class="eq1" x="0" y="2" width="3" height="12" rx="1.5"/>
+        <rect class="eq2" x="6" y="2" width="3" height="12" rx="1.5"/>
+        <rect class="eq3" x="12" y="2" width="3" height="12" rx="1.5"/>
+        <rect class="eq4" x="18" y="2" width="3" height="12" rx="1.5"/>
+        <rect class="eq5" x="24" y="2" width="3" height="12" rx="1.5"/>
+      </g>
 
-        <text x="0" y="26"><tspan fill="#34D399">ai_stack:</tspan><tspan x="82" fill="#E2E8F0">[Gemini Live, OpenAI, Claude, MCP]</tspan></text>
-        <text x="0" y="48"><tspan fill="#34D399">mobile:</tspan><tspan x="82" fill="#E2E8F0">[Kotlin, Compose, Accessibility]</tspan></text>
-        <text x="0" y="70"><tspan fill="#34D399">backend:</tspan><tspan x="82" fill="#E2E8F0">[Python, FastAPI, TypeScript, Odoo]</tspan></text>
-        <text x="0" y="92"><tspan fill="#34D399">workflow:</tspan><tspan x="82" fill="#E2E8F0">[Claude Code, Codex, Antigravity]</tspan></text>
+      <!-- SCENE 1 (0s - 8s): Core Stack Profile -->
+      <g class="scene1" transform="translate(20, 56)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+        <g clip-path="url(#typeCmd1)">
+          <text x="0" y="0"><tspan fill="#A3E635" font-weight="700">$</tspan><tspan fill="#94A3B8"> cat </tspan><tspan fill="#F8FAFC" font-weight="600">profile.yml</tspan></text>
+        </g>
 
-        <text x="0" y="122"><tspan fill="#A3E635" font-weight="700">$</tspan><tspan fill="#94A3B8"> gh release view </tspan><tspan fill="#F8FAFC">skypilot-android</tspan></text>
-        <text x="0" y="146"><tspan fill="#A3E635" font-weight="700">✓</tspan><tspan fill="#BEF264" font-weight="700"> v3.5.0</tspan><tspan fill="#94A3B8">  ·  39 tools  ·  StrongBox Security</tspan></text>
+        <g class="s1-l1"><text x="0" y="30"><tspan fill="#34D399">ai_stack:</tspan><tspan x="82" fill="#E2E8F0">[Gemini Live, OpenAI, Claude, MCP]</tspan></text></g>
+        <g class="s1-l2"><text x="0" y="54"><tspan fill="#34D399">mobile:</tspan><tspan x="82" fill="#E2E8F0">[Kotlin, Compose, Accessibility]</tspan></text></g>
+        <g class="s1-l3"><text x="0" y="78"><tspan fill="#34D399">backend:</tspan><tspan x="82" fill="#E2E8F0">[Python, FastAPI, TypeScript, Odoo]</tspan></text></g>
+        <g class="s1-l4"><text x="0" y="102"><tspan fill="#34D399">workflow:</tspan><tspan x="82" fill="#E2E8F0">[Claude Code, Codex, Antigravity]</tspan></text></g>
+        <g class="s1-l5">
+          <text x="0" y="134"><tspan fill="#A3E635" font-weight="700">✓</tspan><tspan fill="#BEF264"> 4 core domains loaded</tspan><tspan fill="#64748B">  ·  ready</tspan></text>
+        </g>
+      </g>
 
-        <!-- Prompt + Blinking Cursor -->
-        <text x="0" y="168"><tspan fill="#A3E635" font-weight="700">$</tspan></text>
-        <rect x="16" y="156" width="8" height="14" rx="1.5" fill="#A3E635">
-          <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>
+      <!-- SCENE 2 (8s - 16s): SkyPilot v3.5 Live Inspection -->
+      <g class="scene2" transform="translate(20, 56)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+        <g clip-path="url(#typeCmd2)">
+          <text x="0" y="0"><tspan fill="#A3E635" font-weight="700">$</tspan><tspan fill="#94A3B8"> skypilot </tspan><tspan fill="#F8FAFC" font-weight="600">--status --security</tspan></text>
+        </g>
+
+        <g class="s2-l1"><text x="0" y="30"><tspan fill="#34D399">engines:</tspan><tspan x="82" fill="#E2E8F0">Gemini · OpenAI · Claude · Ollama</tspan></text></g>
+        <g class="s2-l2"><text x="0" y="54"><tspan fill="#34D399">actions:</tspan><tspan x="82" fill="#E2E8F0">39 OS tools · 0ms local commands</tspan></text></g>
+        <g class="s2-l3"><text x="0" y="78"><tspan fill="#34D399">shield:</tspan><tspan x="82" fill="#E2E8F0">StrongBox TEE + Taint Guard</tspan></text></g>
+
+        <!-- Animated Security Scan Progress Bar -->
+        <g transform="translate(0, 96)">
+          <rect x="0" y="0" width="320" height="8" rx="4" fill="#0B2A26"/>
+          <rect x="0" y="0" width="0" height="8" rx="4" fill="#A3E635">
+            <animate attributeName="width" values="0;0;320;320;0" keyTimes="0;0.41;0.52;0.66;0.67" dur="24s" repeatCount="indefinite"/>
+          </rect>
+          <text x="332" y="8" fill="#BEF264" font-size="11.5" font-weight="700">56/56 PASS</text>
+        </g>
+
+        <g class="s2-l4">
+          <text x="0" y="134"><tspan fill="#A3E635" font-weight="700">✓</tspan><tspan fill="#BEF264" font-weight="700"> skypilot-android v3.5.0</tspan><tspan fill="#64748B">  ·  MIT</tspan></text>
+        </g>
+      </g>
+
+      <!-- SCENE 3 (16s - 24s): Autonomous Pipeline & Verification -->
+      <g class="scene3" transform="translate(20, 56)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+        <g clip-path="url(#typeCmd3)">
+          <text x="0" y="0"><tspan fill="#A3E635" font-weight="700">$</tspan><tspan fill="#94A3B8"> agent </tspan><tspan fill="#F8FAFC" font-weight="600">ship --verify --all</tspan></text>
+        </g>
+
+        <g class="s3-l1"><text x="0" y="30"><tspan fill="#64748B">[1/3]</tspan><tspan fill="#E2E8F0"> redteam_audit ........ </tspan><tspan fill="#A3E635" font-weight="700">23/23 FIXED</tspan></text></g>
+        <g class="s3-l2"><text x="0" y="54"><tspan fill="#64748B">[2/3]</tspan><tspan fill="#E2E8F0"> android_ci_release ... </tspan><tspan fill="#34D399" font-weight="700">GREEN ✓</tspan></text></g>
+        <g class="s3-l3"><text x="0" y="78"><tspan fill="#64748B">[3/3]</tspan><tspan fill="#E2E8F0"> codeql_security ...... </tspan><tspan fill="#34D399" font-weight="700">0 ALERTS ✓</tspan></text></g>
+
+        <!-- Animated Deploy Progress Bar -->
+        <g transform="translate(0, 96)">
+          <rect x="0" y="0" width="320" height="8" rx="4" fill="#0B2A26"/>
+          <rect x="0" y="0" width="0" height="8" rx="4" fill="#34D399">
+            <animate attributeName="width" values="0;0;320;320" keyTimes="0;0.74;0.86;1" dur="24s" repeatCount="indefinite"/>
+          </rect>
+          <text x="332" y="8" fill="#6EE7B7" font-size="11.5" font-weight="700">LIVE</text>
+        </g>
+
+        <g class="s3-l4">
+          <text x="0" y="134"><tspan fill="#A3E635" font-weight="700">✓</tspan><tspan fill="#BEF264"> build verified</tspan><tspan fill="#64748B">  ·  open to collaborate</tspan></text>
+        </g>
+      </g>
+
+      <!-- Always-Alive Bottom Prompt + Blinking Cursor -->
+      <g transform="translate(20, 214)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+        <text x="0" y="0"><tspan fill="#A3E635" font-weight="700">$</tspan></text>
+        <rect x="16" y="-12" width="8" height="14" rx="1.5" fill="#A3E635">
+          <animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/>
         </rect>
       </g>
-    </g>
 
-    <!-- Bottom Signature Accent Bar -->
-    <rect x="0" y="296" width="1120" height="4" fill="url(#limeRule)"/>
+      <!-- 24-Second 3-Scene Timeline Progress Footer -->
+      <g transform="translate(20, 232)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+        <!-- Segment 1 -->
+        <rect x="0" y="0" width="136" height="3" rx="1.5" fill="#0E302C"/>
+        <rect x="0" y="0" width="0" height="3" rx="1.5" fill="#A3E635">
+          <animate attributeName="width" values="0;136;136;0" keyTimes="0;0.333;0.99;1" dur="24s" repeatCount="indefinite"/>
+        </rect>
+        <text x="0" y="15" fill="#6EE7B7" opacity="0.75">01 STACK</text>
+
+        <!-- Segment 2 -->
+        <rect x="149" y="0" width="136" height="3" rx="1.5" fill="#0E302C"/>
+        <rect x="149" y="0" width="0" height="3" rx="1.5" fill="#A3E635">
+          <animate attributeName="width" values="0;0;136;136;0" keyTimes="0;0.333;0.666;0.99;1" dur="24s" repeatCount="indefinite"/>
+        </rect>
+        <text x="149" y="15" fill="#6EE7B7" opacity="0.75">02 SKYPILOT</text>
+
+        <!-- Segment 3 -->
+        <rect x="298" y="0" width="136" height="3" rx="1.5" fill="#0E302C"/>
+        <rect x="298" y="0" width="0" height="3" rx="1.5" fill="#A3E635">
+          <animate attributeName="width" values="0;0;136;0" keyTimes="0;0.666;0.99;1" dur="24s" repeatCount="indefinite"/>
+        </rect>
+        <text x="298" y="15" fill="#6EE7B7" opacity="0.75">03 VERIFY</text>
+      </g>
+    </g>
   </g>
 
   <!-- Crisp Outer Hairline Border -->
-  <rect x="0.75" y="0.75" width="1118.5" height="298.5" rx="15.25" fill="none" stroke="#164E46" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1118.5" height="318.5" rx="15.25" fill="none" stroke="#18544B" stroke-width="1.5"/>
 </svg>
