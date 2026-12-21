@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=8" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=8" />
-    <img src="assets/header-dark.svg?v=8" alt="Omar Ourrami — 30-Second Animated Cinematic Developer Banner" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=9" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=9" />
+    <img src="assets/header-dark.svg?v=9" alt="Omar Ourrami — 30-Second Animated Cinematic Developer Banner" width="100%" />
   </picture>
 </p>
 
@@ -17,7 +17,7 @@
 
 ### What I Build & Know
 
-I design and ship **autonomous AI agents**, **practical web & mobile apps**, and **high-reliability workflow automation** — combining deep prompt engineering with AI-assisted development workflows (**Claude Code**, **Codex**, **Antigravity**).
+I design and ship **autonomous AI agents**, **practical web & mobile apps**, and **high-reliability workflow automation** — focused on real-time multimodal protocols, mobile security architecture, and end-to-end systems engineering.
 
 | Domain | Core Capabilities |
 | :--- | :--- |
