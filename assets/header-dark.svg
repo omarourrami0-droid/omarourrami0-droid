@@ -83,10 +83,10 @@
       <g transform="translate(20, 56)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
         <text x="0" y="0"><tspan fill="#A3E635" font-weight="700">$</tspan><tspan fill="#94A3B8"> cat </tspan><tspan fill="#F8FAFC">profile.yml</tspan></text>
 
-        <text x="0" y="26"><tspan fill="#34D399">ai_stack:</tspan><tspan fill="#E2E8F0">  [Gemini Live, OpenAI, Claude, MCP]</tspan></text>
-        <text x="0" y="48"><tspan fill="#34D399">mobile:</tspan><tspan fill="#E2E8F0">    [Kotlin, Compose, Accessibility]</tspan></text>
-        <text x="0" y="70"><tspan fill="#34D399">backend:</tspan><tspan fill="#E2E8F0">   [Python, FastAPI, TypeScript, Odoo]</tspan></text>
-        <text x="0" y="92"><tspan fill="#34D399">workflow:</tspan><tspan fill="#E2E8F0">  [Claude Code, Codex, Antigravity]</tspan></text>
+        <text x="0" y="26"><tspan fill="#34D399">ai_stack:</tspan><tspan x="82" fill="#E2E8F0">[Gemini Live, OpenAI, Claude, MCP]</tspan></text>
+        <text x="0" y="48"><tspan fill="#34D399">mobile:</tspan><tspan x="82" fill="#E2E8F0">[Kotlin, Compose, Accessibility]</tspan></text>
+        <text x="0" y="70"><tspan fill="#34D399">backend:</tspan><tspan x="82" fill="#E2E8F0">[Python, FastAPI, TypeScript, Odoo]</tspan></text>
+        <text x="0" y="92"><tspan fill="#34D399">workflow:</tspan><tspan x="82" fill="#E2E8F0">[Claude Code, Codex, Antigravity]</tspan></text>
 
         <text x="0" y="122"><tspan fill="#A3E635" font-weight="700">$</tspan><tspan fill="#94A3B8"> gh release view </tspan><tspan fill="#F8FAFC">skypilot-android</tspan></text>
         <text x="0" y="146"><tspan fill="#A3E635" font-weight="700">✓</tspan><tspan fill="#BEF264" font-weight="700"> v3.5.0</tspan><tspan fill="#94A3B8">  ·  39 tools  ·  StrongBox Security</tspan></text>

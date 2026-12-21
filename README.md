@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=4" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=4" />
-    <img src="assets/header-dark.svg?v=4" alt="Omar Ourrami — AI Agents, Android &amp; Web Systems, Workflow Automation" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=5" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=5" />
+    <img src="assets/header-dark.svg?v=5" alt="Omar Ourrami — AI Agents, Android &amp; Web Systems, Workflow Automation" width="100%" />
   </picture>
 </p>
 
