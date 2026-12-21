@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=7" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=7" />
-    <img src="assets/header-dark.svg?v=7" alt="Omar Ourrami — AI Agents, Android &amp; Web Systems, Workflow Automation" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=8" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=8" />
+    <img src="assets/header-dark.svg?v=8" alt="Omar Ourrami — 30-Second Animated Cinematic Developer Banner" width="100%" />
   </picture>
 </p>
 
