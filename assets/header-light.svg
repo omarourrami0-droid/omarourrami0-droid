@@ -184,7 +184,7 @@
         <g class="s2-l3"><text x="0" y="78"><tspan fill="#34D399">shield:</tspan><tspan x="82" fill="#E2E8F0">StrongBox TEE + Taint Guard</tspan></text></g>
         <g transform="translate(0, 96)">
           <rect x="0" y="0" width="320" height="8" rx="4" fill="#0B2A26"/>
-          <rect x="0" y="0" width="0" height="8" rx="4" fill="#A3E635"><animate attributeName="width" values="0;0;320;320;0" keyTimes="0;0.41;0.52;0.66;0.67" dur="24s" repeatCount="indefinite"/></rect>
+          <rect x="0" y="0" width="0" height="8" rx="4" fill="#A3E635"><animate attributeName="width" values="0;0;320;320;0;0" keyTimes="0;0.41;0.52;0.66;0.67;1" dur="24s" repeatCount="indefinite"/></rect>
           <text x="332" y="8" fill="#BEF264" font-size="11.5" font-weight="700">56/56 PASS</text>
         </g>
         <g class="s2-l4"><text x="0" y="134"><tspan fill="#A3E635" font-weight="700">✓</tspan><tspan fill="#BEF264" font-weight="700"> skypilot-android v3.5.0</tspan><tspan fill="#64748B">  ·  MIT</tspan></text></g>
