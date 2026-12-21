@@ -1,59 +1,73 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=2" />
-    <img src="assets/header-dark.svg?v=2" alt="Omar Ourrami — AI Systems &amp; Android Engineer" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=3" />
+    <img src="assets/header-dark.svg?v=3" alt="Omar Ourrami — Web &amp; App Builder, AI Integration &amp; Automation" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/omarourrami0-droid?tab=repositories"><img src="https://img.shields.io/badge/Focus-Multimodal_AI_Agents-0EA5E9?style=flat-square&labelColor=0F172A" alt="Multimodal AI Agents" /></a>
-  <a href="https://github.com/omarourrami0-droid/skypilot-android"><img src="https://img.shields.io/badge/Flagship-SkyPilot_Android-6366F1?style=flat-square&labelColor=0F172A" alt="SkyPilot Android" /></a>
-  <img src="https://img.shields.io/badge/Location-Casablanca%2C_Morocco-10B981?style=flat-square&labelColor=0F172A" alt="Casablanca, Morocco" />
+  <a href="https://www.linkedin.com/in/omar-ourrami/"><img src="https://img.shields.io/badge/LinkedIn-Omar_Ourrami-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/omarourrami0-droid/skypilot-android"><img src="https://img.shields.io/badge/Flagship_Open_Source-SkyPilot_v3.5-84CC16?style=flat-square&labelColor=05211E" alt="SkyPilot v3.5" /></a>
+  <img src="https://img.shields.io/badge/Focus-AI_Agents_%26_Automation-10B981?style=flat-square&labelColor=05211E" alt="AI Agents & Automation" />
+  <img src="https://img.shields.io/badge/Casablanca-Morocco-0F766E?style=flat-square&labelColor=05211E" alt="Casablanca, Morocco" />
 </p>
 
 ---
 
-### What I Build
+### What I Build & Know
 
-I engineer **real-time multimodal AI agents**, **native Android OS control systems**, and **high-reliability automation pipelines** — focusing on low-latency speech-to-speech protocols, hardware-backed mobile security, and zero-bloat user interfaces.
+I design and ship **autonomous AI agents**, **practical web & mobile apps**, and **high-reliability workflow automation** — combining deep prompt engineering with AI-assisted development workflows (**Claude Code**, **Codex**, **Antigravity**).
 
-- **Now building:** [**SkyPilot**](https://github.com/omarourrami0-droid/skypilot-android) — an open-source, multi-provider (Gemini Live, OpenAI Realtime, Claude, Ollama) voice + screen AI pilot for Android with code-enforced security guards.
-- **Core focus:** Live WebSocket speech/vision protocols, Android Accessibility & Shizuku internals, Jetpack Compose + AGSL shaders, and prompt-injection defense.
-- **Background:** Physics & Computer Science student at **FSBM (UH2C Casablanca)** and production ERP / AI automation builder.
-
----
-
-### Featured Projects
-
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| [**SkyPilot**](https://github.com/omarourrami0-droid/skypilot-android) | **Open-source Skydive-class AI phone pilot for Android.** Multi-provider voice + screen control (Gemini Live, OpenAI Realtime, Claude, OpenRouter, Ollama), zero-drift Set-of-Marks + semantic targeting, hardware-backed Keystore security & Trust Dial. | `Kotlin` `Compose` `AGSL` `WebSocket` `Shizuku` `Android A11y` |
-| [**Outlook Gemini Extractor**](https://github.com/omarourrami0-droid/outlook-gemini-extractor-runtime) | Production document & email extraction runtime powered by Gemini multimodal vision with verified Windows binaries. | `Python` `Gemini API` `OCR` `Windows` |
-| [**Gemini Live Lab**](https://github.com/omarourrami0-droid/gemini-live-app) | Interactive experiments and benchmarks for Gemini Live bidirectional audio, video streaming, and tool calling. | `Python` `WebSockets` `Gemini Live` |
-
----
-
-### Engineering Principles
-
-> **Real-world execution over demos.** Every agent I ship runs through deterministic safety gates, hardware-backed credential storage, post-action visual verification, and automated unit tests.
-
-<details>
-<summary><b>Core Stack & Tooling</b></summary>
-<br />
-
-| Area | Technologies |
+| Domain | Core Capabilities |
 | :--- | :--- |
-| **Languages** | `Kotlin`, `Python`, `TypeScript`, `SQL`, `Rust` |
-| **Android & Mobile** | `Jetpack Compose`, `Material 3`, `AGSL Shaders`, `AccessibilityService`, `Shizuku / Binder`, `Android Keystore (StrongBox)` |
-| **AI & Realtime** | `Gemini Live (Interactions & Bidi)`, `OpenAI Realtime API`, `Anthropic Claude`, `OpenRouter`, `Ollama / vLLM`, `MCP Servers` |
-| **Systems & Automation** | `Odoo ERP`, `Docker`, `FastAPI`, `GitHub Actions`, `FFmpeg`, `Linux` |
-
-</details>
+| **AI Agents & Prompt Engineering** | Multi-step autonomous agents, real-time speech & vision protocols (`Gemini Live`, `OpenAI Realtime`, `Anthropic Claude`, `OpenRouter`, `Ollama`), MCP servers, prompt-injection defense |
+| **Web & Mobile App Development** | Native Android (`Kotlin`, `Jetpack Compose`, `Material 3`, Accessibility, Shizuku), modern Web apps (`TypeScript`, `React`, `Next.js`, `FastAPI`), hardware-backed security |
+| **Workflow Automation & Odoo ERP** | `Python` automation pipelines, `Odoo ERP` operations & custom tooling, multimodal PDF/document extraction, automated reporting & API integrations |
+| **IT Systems & Hardware Support** | Linux & Windows administration, networking, server deployment (`Docker`, `SSH`), IT hardware diagnostics & troubleshooting |
 
 ---
 
-### Activity
+### Flagship Open-Source Project
+
+<table>
+  <tr>
+    <td width="100%">
+      <a href="https://github.com/omarourrami0-droid/skypilot-android">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarourrami0-droid/skypilot-android/main/assets/skypilot-banner-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omarourrami0-droid/skypilot-android/main/assets/skypilot-banner-light.svg" />
+          <img src="https://raw.githubusercontent.com/omarourrami0-droid/skypilot-android/main/assets/skypilot-banner-dark.svg" alt="SkyPilot v3.5 — Open-Source Android AI Phone Pilot" width="100%" />
+        </picture>
+      </a>
+      <br /><br />
+      <b><a href="https://github.com/omarourrami0-droid/skypilot-android">SkyPilot v3.5</a></b> — Open-source, privacy-hardened Skydive-class AI phone pilot running 100% natively on Android. Supports <b>Gemini Live</b>, <b>OpenAI Realtime</b>, <b>Claude</b>, <b>OpenRouter</b>, and local <b>Ollama/vLLM</b> with 39 verified tools, universal lock screen unlock, 0ms instant commands, and code-enforced security (StrongBox Keystore, Privacy Shield, Homoglyph &amp; Prompt-Injection Guard).
+      <br /><br />
+      <code>Kotlin</code> <code>Jetpack Compose</code> <code>AGSL</code> <code>WebSocket</code> <code>Android Accessibility</code> <code>Shizuku</code> <code>MIT License</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Odoo_ERP-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+---
+
+### Contribution Activity
 
 <p align="center">
   <picture>
