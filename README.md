@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/omar-ourrami/"><img src="https://img.shields.io/badge/LinkedIn-Omar_Ourrami-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/omarourrami0-droid/skypilot-android"><img src="https://img.shields.io/badge/Flagship_Open_Source-SkyPilot_v3.5-84CC16?style=flat-square&labelColor=05211E" alt="SkyPilot v3.5" /></a>
+  <a href="https://github.com/omarourrami0-droid/skypilot-android"><img src="https://img.shields.io/badge/Flagship_Open_Source-SkyPilot-84CC16?style=flat-square&labelColor=05211E" alt="SkyPilot" /></a>
   <img src="https://img.shields.io/badge/Focus-AI_Agents_%26_Automation-10B981?style=flat-square&labelColor=05211E" alt="AI Agents & Automation" />
   <img src="https://img.shields.io/badge/Casablanca-Morocco-0F766E?style=flat-square&labelColor=05211E" alt="Casablanca, Morocco" />
 </p>
@@ -34,16 +34,12 @@ I design and ship **autonomous AI agents**, **practical web & mobile apps**, and
   <tr>
     <td width="100%">
       <a href="https://github.com/omarourrami0-droid/skypilot-android">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarourrami0-droid/skypilot-android/main/assets/skypilot-banner-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omarourrami0-droid/skypilot-android/main/assets/skypilot-banner-light.svg" />
-          <img src="https://raw.githubusercontent.com/omarourrami0-droid/skypilot-android/main/assets/skypilot-banner-dark.svg" alt="SkyPilot v3.5 — Open-Source Android AI Phone Pilot" width="100%" />
-        </picture>
+        <img src="https://raw.githubusercontent.com/omarourrami0-droid/skypilot-android/main/assets/banner.png" alt="SkyPilot: you talk, it does the tapping" width="100%" />
       </a>
       <br /><br />
-      <b><a href="https://github.com/omarourrami0-droid/skypilot-android">SkyPilot v3.5</a></b> — Open-source, privacy-hardened Skydive-class AI phone pilot running 100% natively on Android. Supports <b>Gemini Live</b>, <b>OpenAI Realtime</b>, <b>Claude</b>, <b>OpenRouter</b>, and local <b>Ollama/vLLM</b> with 39 verified tools, universal lock screen unlock, 0ms instant commands, and code-enforced security (StrongBox Keystore, Privacy Shield, Homoglyph &amp; Prompt-Injection Guard).
+      <b><a href="https://github.com/omarourrami0-droid/skypilot-android">SkyPilot</a></b>: talk to your Android phone and it does the tapping, in your real apps. It finishes the task, checks the result, then stops. Works with a free Gemini key, OpenAI, Claude, OpenRouter, or a model on your own computer.
       <br /><br />
-      <code>Kotlin</code> <code>Jetpack Compose</code> <code>AGSL</code> <code>WebSocket</code> <code>Android Accessibility</code> <code>Shizuku</code> <code>MIT License</code>
+      <code>Kotlin</code> <code>Jetpack Compose</code> <code>WebSocket</code> <code>Android Accessibility</code> <code>Shizuku</code> <code>MIT License</code>
     </td>
   </tr>
 </table>
